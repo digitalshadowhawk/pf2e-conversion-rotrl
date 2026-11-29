@@ -18,48 +18,32 @@
           "gm": "",
           "value": "<p data-visibility=\"gm\"><strong>Trigger</strong> 2 creatures, who aren't eating, stay in this room for more than a round.</p>\n<p><strong>Effect&nbsp;</strong>When the hunger pangs strike, all creatures in the room must make @Check[type:fortitude|dc:34] saves to resist being affected as though by a 6th lvl @Compendium[pf2e.spells-srd.siU9xRlqWXeKT0mH]{Feast of Ashes} spell and taking a days starvation damage immediately [[/r {5d4}]] and becoming @Compendium[pf2e.conditionitems.HL2l2VRSaQHu9lUw]{Fatigued}&nbsp; from the sudden phantom hunger.</p>\n<p>Accompyanying this ravenous sensation is the conviction that only the flesh of the other PCs can sat ethe hunger. Any character who took starvation damage must make a @Check[type:will|dc:34] save to resist becoming</p>\n<ul>\n<li>@Compendium[pf2e.conditionitems.i3OJZU2nk64Df3xm]{Clumsy}</li>\n<li>@Compendium[pf2e.conditionitems.MIRkyAjyBeXivMa7]{Enfeebled}</li>\n<li>@Compendium[pf2e.conditionitems.e1XGnhKNSQIm5IXg]{Stupefied}</li>\n</ul>\n<p>as the cannibal urgings overwhelm the PC and drive them to the brink of madness.</p>\n<p>The hunger and conditions persists only until they eat someting.</p>"
         },
-        "source": {
-          "value": ""
-        },
         "rules": [],
         "slug": null,
-        "schema": {
-          "version": 0.827,
-          "lastMigration": {
-            "datetime": "2023-02-25T13:08:58.862-06:00",
-            "version": {
-              "schema": 0.815,
-              "foundry": "10.291",
-              "system": "4.8.1"
-            }
-          }
-        },
         "traits": {
           "value": [
-            "necromancy",
             "occult"
           ],
-          "rarity": "common"
+          "otherTags": []
         },
         "actionType": {
           "value": "reaction"
         },
-        "actionCategory": {
-          "value": ""
-        },
         "actions": {
           "value": null
         },
-        "requirements": {
-          "value": ""
-        },
-        "trigger": {
-          "value": ""
-        },
         "deathNote": false,
-        "weapon": {
-          "value": ""
-        }
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "_migration": {
+          "version": null,
+          "previous": null
+        },
+        "category": null
       },
       "ownership": {
         "default": 0
@@ -92,22 +76,15 @@
     }
   },
   "system": {
-    "source": {
-      "value": "Pathfinder Core Rulebook"
-    },
-    "creatureType": "",
     "saves": {
       "fortitude": {
-        "value": 0,
-        "saveDetail": ""
+        "value": 0
       },
       "reflex": {
-        "value": 0,
-        "saveDetail": ""
+        "value": 0
       },
       "will": {
-        "value": 0,
-        "saveDetail": ""
+        "value": 0
       }
     },
     "attributes": {
@@ -118,8 +95,7 @@
         "value": 0,
         "max": 0,
         "temp": 0,
-        "details": "",
-        "tempmax": 0
+        "details": ""
       },
       "hardness": 0,
       "stealth": {
@@ -127,7 +103,9 @@
         "details": "<p>(Expert) to notice sudden twinges of unnatural hunger.</p>"
       },
       "emitsSound": "encounter",
-      "hasHealth": false
+      "immunities": [],
+      "weaknesses": [],
+      "resistances": []
     },
     "details": {
       "isComplex": false,
@@ -137,9 +115,14 @@
       "disable": "<ul>\n<li>@Check[type:religion|dc:33|traits:haunt] (trained) to calm the spirits</li>\n<li>@Check[type:survival|dc:26|traits:haunt] (trained) to quickly retrieve and eat something before the hunger pangs escalate</li>\n</ul>\n<p>Anyone actually eating when the haunt triggers is immune.</p>",
       "description": "<p>As the PC investigate this roo, they begin experiencing subtle twigs of hunger. Without much more warning, these twigs erupt into full blown pangs of painful starvation and unholy urges to feat on their companions. While these hunger pangs pass quickly, the damage to the mind is more persistent.</p>",
       "reset": "<p>1 day</p>",
-      "routine": ""
+      "routine": "",
+      "publication": {
+        "title": "",
+        "authors": "",
+        "license": "OGL",
+        "remaster": false
+      }
     },
-    "statusEffects": [],
     "traits": {
       "value": [
         "haunt"
@@ -149,16 +132,9 @@
         "value": "med"
       }
     },
-    "schema": {
-      "version": 0.827,
-      "lastMigration": {
-        "datetime": "2023-02-25T13:08:58.862-06:00",
-        "version": {
-          "schema": 0.815,
-          "foundry": "10.291",
-          "system": "4.8.1"
-        }
-      }
+    "_migration": {
+      "version": null,
+      "previous": null
     }
   },
   "ownership": {

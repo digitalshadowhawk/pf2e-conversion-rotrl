@@ -14,15 +14,13 @@
   "system": {
     "description": {
       "gm": "",
-      "value": "",
-      "chat": "",
-      "unidentified": ""
+      "value": ""
     },
     "rules": [],
     "slug": null,
     "_migration": {
       "version": null,
-      "lastMigration": null
+      "previous": null
     },
     "traits": {
       "otherTags": [],
@@ -45,18 +43,17 @@
     },
     "hp": {
       "value": 0,
-      "max": 0,
-      "brokenThreshold": 0
+      "max": 0
     },
     "hardness": 0,
     "price": {
       "value": {
         "gp": 115
-      }
+      },
+      "per": 1
     },
     "equipped": {
-      "carryType": "worn",
-      "handsHeld": 0
+      "carryType": "worn"
     },
     "containerId": null,
     "size": "med",
@@ -68,54 +65,16 @@
       "status": "identified",
       "unidentified": {
         "name": "",
-        "img": "",
+        "img": "systems/pf2e/icons/unidentified_item_icons/adventuring_gear.webp",
         "data": {
           "description": {
             "value": ""
           }
         }
-      },
-      "misidentified": {}
-    },
-    "stackGroup": "gems",
-    "source": {
-      "value": ""
-    },
-    "schema": {
-      "version": 0.827,
-      "lastMigration": {
-        "datetime": "2023-02-25T13:08:59.839-06:00",
-        "version": {
-          "schema": 0.815,
-          "foundry": "10.291",
-          "system": "4.8.1"
-        }
       }
     },
-    "weight": {
-      "value": "-"
-    },
-    "equippedBulk": {
-      "value": ""
-    },
-    "negateBulk": {
-      "value": "0"
-    },
-    "preciousMaterial": {
-      "value": ""
-    },
-    "preciousMaterialGrade": {
-      "value": ""
-    },
-    "usage": {
-      "value": "held-in-one-hand"
-    },
-    "identified": {
-      "value": true
-    },
-    "rarity": {
-      "value": "common"
-    }
+    "category": "gem",
+    "temporary": false
   },
   "ownership": {
     "default": 0,

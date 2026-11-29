@@ -1,0 +1,182 @@
+# Release workflow for a Foundry VTT module.
+#
+# This file is meant to be IDENTICAL in every module repo. Anything
+# repo-specific lives in module.json, package.json, or .distignore, never here.
+# To check a repo is in sync, diff this file against the canonical copy.
+#
+# Trigger: publishing a GitHub release (not drafting or editing one).
+# Tag format: "1.2.3" or "v1.2.3" (pre-release suffixes like "1.2.3-beta.1" are fine).
+#
+# What it does:
+#   1. Writes version/url/manifest/download into module.json from the tag and repo.
+#   2. If package.json has a "pack" script, installs deps and builds compendium packs.
+#   3. Checks every file module.json references actually exists.
+#   4. Zips the standard runtime folders (minus anything in .distignore).
+#   5. Attaches module.json + module.zip to the GitHub release.
+#   6. Publishes to foundryvtt.com, if the PACKAGE_TOKEN secret is set and
+#      the release isn't marked as a pre-release.
+#
+# Works unchanged in a fork: all URLs come from github.repository, and the
+# foundryvtt.com step skips itself when PACKAGE_TOKEN isn't configured.
+
+name: Release
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+env:
+  TAG: ${{ github.event.release.tag_name }}
+  PROJECT_URL: "https://github.com/${{ github.repository }}"
+  LATEST_MANIFEST_URL: "https://github.com/${{ github.repository }}/releases/latest/download/module.json"
+  RELEASE_MANIFEST_URL: "https://github.com/${{ github.repository }}/releases/download/${{ github.event.release.tag_name }}/module.json"
+  RELEASE_ZIP_URL: "https://github.com/${{ github.repository }}/releases/download/${{ github.event.release.tag_name }}/module.zip"
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      # Exposed as env so later steps can test whether it's set (secrets
+      # can't be used directly in `if:`).
+      PACKAGE_TOKEN: ${{ secrets.PACKAGE_TOKEN }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Extract version from tag
+        id: version
+        run: |
+          VERSION="${TAG#v}"
+          if ! [[ "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+([-.][0-9A-Za-z.-]+)?$ ]]; then
+            echo "::error::Release tag '$TAG' is not a version like 1.2.3 or v1.2.3"
+            exit 1
+          fi
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+
+      # Runs before the pack build so tools/packs.mjs can stamp the real
+      # version into "{{MODULE_VERSION}}" placeholders in pack content.
+      - name: Write release values into module.json
+        run: |
+          jq --arg version  "${{ steps.version.outputs.version }}" \
+             --arg url      "$PROJECT_URL" \
+             --arg manifest "$LATEST_MANIFEST_URL" \
+             --arg download "$RELEASE_ZIP_URL" \
+             '.version = $version | .url = $url | .manifest = $manifest | .download = $download' \
+             module.json > module.tmp.json
+          mv module.tmp.json module.json
+          cat module.json
+
+      - name: Check for a pack build
+        id: pack
+        run: |
+          if [ -f package.json ] && jq -e '.scripts.pack' package.json > /dev/null; then
+            echo "enabled=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "enabled=false" >> "$GITHUB_OUTPUT"
+            echo "No \"pack\" script in package.json; skipping pack build."
+          fi
+
+      - name: Set up Node
+        if: steps.pack.outputs.enabled == 'true'
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      - name: Install dependencies
+        if: steps.pack.outputs.enabled == 'true'
+        run: |
+          if [ -f package-lock.json ]; then npm ci; else npm install; fi
+
+      - name: Build compendium packs
+        if: steps.pack.outputs.enabled == 'true'
+        run: npm run pack
+
+      # Missing code/style/language files fail the release. Missing pack
+      # folders only warn: a declared pack with no content yet (no JSON
+      # source) is legitimate, and Foundry treats it as an empty compendium.
+      - name: Verify module.json paths
+        run: |
+          missing=0
+          while IFS= read -r f; do
+            [ -z "$f" ] && continue
+            f="${f#/}"
+            if [ ! -e "$f" ]; then
+              echo "::error::module.json references '$f', which doesn't exist"
+              missing=1
+            fi
+          done < <(jq -r '
+            [ (.esmodules // [])[],
+              (.scripts   // [])[],
+              (.styles    // [])[],
+              ((.languages // [])[] | .path) ]
+            | .[] | if type == "object" then .src else . end' module.json)
+
+          while IFS= read -r f; do
+            [ -z "$f" ] && continue
+            f="${f#/}"
+            if [ ! -e "$f" ]; then
+              echo "::warning::Pack '$f' has no content (no JSON source in packs/_source); it will ship empty."
+            fi
+          done < <(jq -r '(.packs // [])[] | .path' module.json)
+
+          exit $missing
+
+      - name: Create module archive
+        run: |
+          # Top-level files: module.json, LICENSE*, and any *.md except
+          # MAINTAINING.md (so README, CHANGELOG, ORC.md, OpenGameLicense.md ship).
+          include=(module.json)
+          for f in LICENSE* *.md; do
+            [ -f "$f" ] && [ "$f" != "MAINTAINING.md" ] && include+=("$f")
+          done
+
+          # Standard runtime folders, included only if they exist.
+          for d in scripts src styles templates languages packs assets images; do
+            [ -d "$d" ] && include+=("$d")
+          done
+
+          # Always excluded, plus any patterns listed in .distignore.
+          exclude=("packs/_source/*" "*.scss" "*.map" "*/.DS_Store" "*/.gitkeep")
+          if [ -f .distignore ]; then
+            while IFS= read -r line || [ -n "$line" ]; do
+              line="${line%%#*}"
+              line="$(echo "$line" | xargs)"
+              [ -n "$line" ] && exclude+=("$line")
+            done < .distignore
+          fi
+
+          echo "Including: ${include[*]}"
+          echo "Excluding: ${exclude[*]}"
+          zip --recurse-paths ./module.zip "${include[@]}" -x "${exclude[@]}"
+          unzip -l module.zip
+
+      - name: Upload files to GitHub release
+        uses: ncipollo/release-action@v1
+        with:
+          allowUpdates: true
+          omitNameDuringUpdate: true
+          omitBodyDuringUpdate: true
+          omitPrereleaseDuringUpdate: true
+          token: ${{ secrets.GITHUB_TOKEN }}
+          artifacts: "./module.json, ./module.zip"
+          tag: ${{ env.TAG }}
+
+      - name: Publish to foundryvtt.com
+        if: env.PACKAGE_TOKEN != '' && github.event.release.prerelease == false
+        uses: cs96and/FoundryVTT-release-package@v1
+        with:
+          package-token: ${{ env.PACKAGE_TOKEN }}
+          manifest-url: ${{ env.RELEASE_MANIFEST_URL }}
+
+      - name: Note skipped foundryvtt.com publish
+        if: env.PACKAGE_TOKEN == '' || github.event.release.prerelease == true
+        run: |
+          if [ -z "$PACKAGE_TOKEN" ]; then
+            echo "::notice::PACKAGE_TOKEN secret not set; skipped publishing to foundryvtt.com."
+          else
+            echo "::notice::Pre-release; skipped publishing to foundryvtt.com."
+          fi

@@ -1,12 +1,13 @@
 {
-  "name": "pf2e-conversion-rotrl",
+  "name": "MODULE-ID",
   "version": "0.0.0",
-  "description": "A module containing Scenes and PF2e conversions of creatures from Rise of the Runelords.",
+  "description": "Dev tooling for the MODULE-ID Foundry VTT module. The real version lives in module.json / the release tag.",
   "private": true,
   "type": "module",
+  "license": "MIT",
   "scripts": {
-    "unpack": "node scripts/packs.mjs unpack",
-    "pack": "node scripts/packs.mjs pack"
+    "pack": "node tools/packs.mjs pack",
+    "unpack": "node tools/packs.mjs unpack"
   },
   "devDependencies": {
     "@foundryvtt/foundryvtt-cli": "^3.0.4"

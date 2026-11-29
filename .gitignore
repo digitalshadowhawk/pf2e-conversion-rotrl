@@ -1,12 +1,25 @@
-/.idea/
-/pf2e-conversion-rotrl.lock
+# --- Standard (identical in every module repo) ---
 
 # Node
 node_modules/
 
-# Compiled compendium packs (LevelDB) - these are a build artifact.
-# Source of truth lives in packs/_source/**/*.json (see scripts/packs.mjs,
-# `npm run pack` / `npm run unpack`). Run `npm run pack` locally to
-# regenerate these before loading the module in Foundry or cutting a release.
+# Compiled compendium packs (LevelDB) are build output.
+# Original is packs/_source/<pack>/*.json; run `npm run pack` to rebuild.
 /packs/*/
 !/packs/_source/
+
+# Release build output
+/module.zip
+/module.tmp.json
+
+# Foundry lock files
+*.lock
+
+# Editors / OS
+.idea/
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+
+# --- Repo-specific (add below this line) ---

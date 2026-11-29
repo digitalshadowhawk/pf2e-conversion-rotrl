@@ -17,45 +17,30 @@
           "gm": "",
           "value": "<p data-visibility=\"gm\"><strong>Trigger</strong> Placing any amount of weight on one of these three steps causes that section of the step and rail to collapse outward.</p>\n<p><strong>Effect</strong> The triggering creature is dumped into the central shaft of the stairwell, 50. ft above the ground. They can use the @Compendium[pf2e.actionspf2e.3yoajuKjwHZ9ApUY]{Grab an Edge} rection to avoid falling.</p>\n<p>&nbsp;</p>\n<p>&nbsp;</p>"
         },
-        "source": {
-          "value": ""
-        },
         "rules": [],
         "slug": null,
-        "schema": {
-          "version": 0.827,
-          "lastMigration": {
-            "datetime": "2023-02-25T13:08:55.280-06:00",
-            "version": {
-              "schema": 0.827,
-              "foundry": "10.291",
-              "system": "4.8.1"
-            }
-          }
-        },
         "traits": {
           "value": [],
-          "rarity": "common"
+          "otherTags": []
         },
         "actionType": {
           "value": "reaction"
         },
-        "actionCategory": {
-          "value": ""
-        },
         "actions": {
           "value": null
         },
-        "requirements": {
-          "value": ""
-        },
-        "trigger": {
-          "value": ""
-        },
         "deathNote": false,
-        "weapon": {
-          "value": ""
-        }
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "_migration": {
+          "version": null,
+          "previous": null
+        },
+        "category": null
       },
       "ownership": {
         "default": 0
@@ -89,22 +74,15 @@
   },
   "_id": "jzOt9ZXzAQVj9uLL",
   "system": {
-    "source": {
-      "value": "Pathfinder Core Rulebook"
-    },
-    "creatureType": "",
     "saves": {
       "fortitude": {
-        "value": 1,
-        "saveDetail": ""
+        "value": 1
       },
       "reflex": {
-        "value": 1,
-        "saveDetail": ""
+        "value": 1
       },
       "will": {
-        "value": 0,
-        "saveDetail": ""
+        "value": 0
       }
     },
     "attributes": {
@@ -115,8 +93,7 @@
         "value": 12,
         "max": 12,
         "temp": 0,
-        "details": "",
-        "tempmax": 0
+        "details": ""
       },
       "hardness": 3,
       "stealth": {
@@ -124,18 +101,22 @@
         "details": "<p>(trained)</p>"
       },
       "emitsSound": "encounter",
-      "hasHealth": true,
       "immunities": [
         {
-          "type": "critical-hits"
+          "type": "critical-hits",
+          "exceptions": []
         },
         {
-          "type": "object-immunities"
+          "type": "object-immunities",
+          "exceptions": []
         },
         {
-          "type": "precision"
+          "type": "precision",
+          "exceptions": []
         }
-      ]
+      ],
+      "weaknesses": [],
+      "resistances": []
     },
     "details": {
       "isComplex": false,
@@ -145,9 +126,14 @@
       "disable": "<p>@Check[type:thievery|dc:33] (Master) to lock stairs in place.</p>",
       "description": "<p>A section of trapped stair stands 50 feet above the floor of area B6.</p>",
       "reset": "<p>Manual. the collapsed steps and rails can be reset by a lever hidden in area B11.</p>",
-      "routine": ""
+      "routine": "",
+      "publication": {
+        "title": "",
+        "authors": "",
+        "license": "OGL",
+        "remaster": false
+      }
     },
-    "statusEffects": [],
     "traits": {
       "value": [
         "mechanical",
@@ -158,16 +144,9 @@
         "value": "med"
       }
     },
-    "schema": {
-      "version": 0.827,
-      "lastMigration": {
-        "datetime": "2023-02-25T13:08:55.280-06:00",
-        "version": {
-          "schema": 0.827,
-          "foundry": "10.291",
-          "system": "4.8.1"
-        }
-      }
+    "_migration": {
+      "version": null,
+      "previous": null
     }
   },
   "ownership": {

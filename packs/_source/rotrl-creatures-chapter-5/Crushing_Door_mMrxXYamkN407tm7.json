@@ -1,0 +1,263 @@
+{
+  "name": "Crushing Door",
+  "type": "hazard",
+  "ownership": {
+    "default": 0,
+    "bzpO7kwxkhidtvga": 3
+  },
+  "prototypeToken": {
+    "flags": {
+      "pf2e": {
+        "linkToActorSize": false,
+        "autoscale": false
+      }
+    },
+    "height": 1,
+    "width": 1,
+    "sight": {
+      "enabled": false,
+      "range": 0,
+      "angle": 360,
+      "visionMode": "basic",
+      "color": null,
+      "attenuation": 0.1,
+      "brightness": 0,
+      "saturation": 0,
+      "contrast": 0
+    },
+    "name": "Crushing Door",
+    "displayName": 20,
+    "actorLink": false,
+    "texture": {
+      "src": "systems/pf2e/icons/default-icons/hazard.svg",
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "fit": "contain",
+      "scaleX": 1,
+      "scaleY": 1,
+      "rotation": 0,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+    },
+    "lockRotation": true,
+    "rotation": 0,
+    "alpha": 1,
+    "disposition": -1,
+    "displayBars": 20,
+    "bar1": {
+      "attribute": "attributes.hp"
+    },
+    "bar2": {
+      "attribute": null
+    },
+    "light": {
+      "negative": false,
+      "priority": 0,
+      "alpha": 0.5,
+      "angle": 360,
+      "bright": 0,
+      "color": null,
+      "coloration": 1,
+      "dim": 0,
+      "attenuation": 0.5,
+      "luminosity": 0.5,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "animation": {
+        "type": null,
+        "speed": 5,
+        "intensity": 5,
+        "reverse": false
+      },
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "detectionModes": [],
+    "occludable": {
+      "radius": 0
+    },
+    "ring": {
+      "enabled": false,
+      "colors": {
+        "ring": null,
+        "background": null
+      },
+      "effects": 1,
+      "subject": {
+        "scale": 1,
+        "texture": null
+      }
+    },
+    "turnMarker": {
+      "mode": 1,
+      "animation": null,
+      "src": null,
+      "disposition": false
+    },
+    "movementAction": null,
+    "randomImg": false,
+    "appendNumber": false,
+    "prependAdjective": false
+  },
+  "effects": [],
+  "system": {
+    "_migration": {
+      "version": 0.955,
+      "previous": null
+    },
+    "traits": {
+      "value": [
+        "mechanical",
+        "trap"
+      ],
+      "rarity": "common",
+      "size": {
+        "value": "lg"
+      }
+    },
+    "attributes": {
+      "hp": {
+        "value": 90,
+        "max": 90,
+        "temp": 0,
+        "details": "trap stops working but doesn't retract into the wall if broken"
+      },
+      "ac": {
+        "value": 36
+      },
+      "hardness": 24,
+      "stealth": {
+        "value": 31,
+        "details": "<p>(master)</p>"
+      },
+      "immunities": [
+        {
+          "type": "critical-hits",
+          "exceptions": []
+        },
+        {
+          "type": "precision",
+          "exceptions": []
+        }
+      ],
+      "weaknesses": [],
+      "resistances": [],
+      "emitsSound": "encounter"
+    },
+    "details": {
+      "description": "",
+      "level": {
+        "value": 14
+      },
+      "isComplex": false,
+      "disable": "<p>@Check[type:thievery|dc:33] (expert) twice</p>",
+      "routine": "",
+      "reset": "<p>Automatic after 1 minute</p>",
+      "publication": {
+        "title": "",
+        "authors": "",
+        "license": "OGL",
+        "remaster": false
+      }
+    },
+    "saves": {
+      "fortitude": {
+        "value": 28
+      },
+      "reflex": {
+        "value": 22
+      },
+      "will": {
+        "value": null
+      }
+    }
+  },
+  "_id": "mMrxXYamkN407tm7",
+  "img": "systems/pf2e/icons/default-icons/hazard.svg",
+  "items": [
+    {
+      "type": "action",
+      "name": "Crush",
+      "system": {
+        "actionType": {
+          "value": "reaction"
+        },
+        "description": {
+          "value": "<p><strong>Trigger</strong> Creature touches the door</p><p><strong>Effect</strong> All creatures standing in the spaces between the door and the opposite wall take @Damage[(3d10+18)[bludgeoning]] damage (@Check[type:reflex|dc:39|basic] save). Creatures who fail this save are additionally pinned to the wall by the crushing door and are continuously pressed into it, taking @Damage[(3d10+18)[bludgeoning]] damage (@Check[type:reflex|dc:34|basic] save) each round until the trap resets or is disabled.</p>",
+          "gm": ""
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "rules": [],
+        "slug": null,
+        "traits": {
+          "otherTags": [],
+          "value": []
+        },
+        "_migration": {
+          "version": 0.955,
+          "previous": {
+            "schema": null,
+            "foundry": "13.351",
+            "system": "7.12.2"
+          }
+        },
+        "actions": {
+          "value": null
+        },
+        "category": null,
+        "deathNote": false
+      },
+      "effects": [],
+      "_id": "aViRzuFc2ve0I2wG",
+      "img": "systems/pf2e/icons/default-icons/action.svg",
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "bzpO7kwxkhidtvga": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "pf2e",
+        "systemVersion": "7.12.2",
+        "createdTime": 1789086708960,
+        "modifiedTime": 1789086900815,
+        "lastModifiedBy": "bzpO7kwxkhidtvga"
+      },
+      "_key": "!actors.items!mMrxXYamkN407tm7.aViRzuFc2ve0I2wG"
+    }
+  ],
+  "folder": null,
+  "sort": 1700000,
+  "flags": {
+    "pf2e": {
+      "editMode": false
+    }
+  },
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "pf2e",
+    "systemVersion": "7.12.2",
+    "createdTime": 1789086418427,
+    "modifiedTime": 1795982472755,
+    "lastModifiedBy": "bzpO7kwxkhidtvga"
+  },
+  "_key": "!actors!mMrxXYamkN407tm7"
+}

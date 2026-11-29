@@ -18,48 +18,32 @@
           "gm": "",
           "value": "<p data-visibility=\"gm\"><strong>Trigger</strong> A creature touches the bones .</p>\n<p><strong>Effect&nbsp;</strong>To observers, the haunted character suddenly begins thrashing wildly, as if dozens of invisible hands were tugging and pushing him about the room. At the same time, bloody wounds from invisible teeth appear across the victim's body. The haunted character perceives that he has suddenly been surrounded by half a dozen emaciated but fantastically strong dwarves, all of whom are attempting to eat him alive. The 6 ghosts each make an attack roll against the PC.</p>\n<p>A character killed by these bites is torn apart so that nothing remains but a red, well-gnawed skeleton draped in his gear.&nbsp;</p>"
         },
-        "source": {
-          "value": ""
-        },
         "rules": [],
         "slug": null,
-        "schema": {
-          "version": 0.827,
-          "lastMigration": {
-            "datetime": "2023-02-25T13:08:55.296-06:00",
-            "version": {
-              "schema": 0.827,
-              "foundry": "10.291",
-              "system": "4.8.1"
-            }
-          }
-        },
         "traits": {
           "value": [
-            "necromancy",
             "occult"
           ],
-          "rarity": "common"
+          "otherTags": []
         },
         "actionType": {
           "value": "reaction"
         },
-        "actionCategory": {
-          "value": ""
-        },
         "actions": {
           "value": null
         },
-        "requirements": {
-          "value": ""
-        },
-        "trigger": {
-          "value": ""
-        },
         "deathNote": false,
-        "weapon": {
-          "value": ""
-        }
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "_migration": {
+          "version": null,
+          "previous": null
+        },
+        "category": null
       },
       "ownership": {
         "default": 0
@@ -90,39 +74,20 @@
           "gm": "",
           "value": ""
         },
-        "source": {
-          "value": ""
-        },
         "rules": [],
         "slug": null,
-        "schema": {
-          "version": 0.827,
-          "lastMigration": {
-            "datetime": "2023-02-25T13:08:55.296-06:00",
-            "version": {
-              "schema": 0.827,
-              "foundry": "10.291",
-              "system": "4.8.1"
-            }
-          }
-        },
         "traits": {
           "value": [
-            "necromancy",
             "occult"
           ],
-          "rarity": "common"
-        },
-        "weaponType": {
-          "value": "melee"
-        },
-        "attack": {
-          "value": ""
+          "otherTags": [],
+          "config": {}
         },
         "damageRolls": {
           "upifamb3waq7vs6m0k1r": {
             "damage": "1d10+6",
-            "damageType": "piercing"
+            "damageType": "piercing",
+            "category": null
           }
         },
         "bonus": {
@@ -130,7 +95,21 @@
         },
         "attackEffects": {
           "value": []
-        }
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "_migration": {
+          "version": null,
+          "previous": null
+        },
+        "action": "strike",
+        "area": null,
+        "range": null,
+        "subjectToMAP": true
       },
       "ownership": {
         "default": 0,
@@ -164,22 +143,15 @@
     }
   },
   "system": {
-    "source": {
-      "value": "Pathfinder Core Rulebook"
-    },
-    "creatureType": "",
     "saves": {
       "fortitude": {
-        "value": 0,
-        "saveDetail": ""
+        "value": 0
       },
       "reflex": {
-        "value": 0,
-        "saveDetail": ""
+        "value": 0
       },
       "will": {
-        "value": 0,
-        "saveDetail": ""
+        "value": 0
       }
     },
     "attributes": {
@@ -190,8 +162,7 @@
         "value": 0,
         "max": 0,
         "temp": 0,
-        "details": "",
-        "tempmax": 0
+        "details": ""
       },
       "hardness": 0,
       "stealth": {
@@ -199,7 +170,9 @@
         "details": "<p>(Expert) to hear the rising whispers and slobbering grunts of the hungry dead.</p>\n<p>&nbsp;</p>"
       },
       "emitsSound": "encounter",
-      "hasHealth": false
+      "immunities": [],
+      "weaknesses": [],
+      "resistances": []
     },
     "details": {
       "isComplex": false,
@@ -209,9 +182,14 @@
       "disable": "<ul>\n<li>@Check[type:religion|dc:38|traits:haunt] (trained) to temporarily sanctify the bones</li>\n</ul>",
       "description": "<p>The first person to examine the bones is in for a rough surprise - on one of the bones, he recognizes his own jewelry: a ring on a skeletal finger, a necklace draped over a ribcage, or a belt dangling over ivory hips. With this discovery comes the conviction that the gnawed bones are, in fact, that character's own. An instant later, that character becomes surrounded by a whirling storm of shadowy forms as the ghosts of the cannibalized dead attempt to add that PC to their number. </p>",
       "reset": "<p>1 minute</p>",
-      "routine": ""
+      "routine": "",
+      "publication": {
+        "title": "",
+        "authors": "",
+        "license": "OGL",
+        "remaster": false
+      }
     },
-    "statusEffects": [],
     "traits": {
       "value": [
         "haunt"
@@ -221,18 +199,10 @@
         "value": "med"
       }
     },
-    "schema": {
-      "version": 0.827,
-      "lastMigration": {
-        "datetime": "2023-02-25T13:08:55.296-06:00",
-        "version": {
-          "schema": 0.827,
-          "foundry": "10.291",
-          "system": "4.8.1"
-        }
-      }
-    },
-    "customModifiers": {}
+    "_migration": {
+      "version": null,
+      "previous": null
+    }
   },
   "ownership": {
     "default": 0,

@@ -1314,6 +1314,7 @@
         },
         "range": null,
         "expend": null,
+        "ammo": null,
         "reload": {
           "value": ""
         },
@@ -1510,6 +1511,7 @@
         },
         "range": 60,
         "expend": null,
+        "ammo": null,
         "reload": {
           "value": "0"
         },
@@ -1865,8 +1867,8 @@
         "usage": {
           "value": "held-in-one-hand"
         },
-        "stackGroup": "arrows",
         "spell": null,
+        "stackGroup": "arrows",
         "source": {
           "value": ""
         },
@@ -1939,22 +1941,8 @@
           "gm": "",
           "value": ""
         },
-        "source": {
-          "value": ""
-        },
         "rules": [],
         "slug": null,
-        "schema": {
-          "version": 0.827,
-          "lastMigration": {
-            "datetime": "2023-02-25T13:08:57.247-06:00",
-            "version": {
-              "schema": 0.815,
-              "foundry": "10.291",
-              "system": "4.8.1"
-            }
-          }
-        },
         "traits": {
           "value": [
             "forceful",
@@ -1962,18 +1950,14 @@
             "reach-10",
             "sweep"
           ],
-          "rarity": "common"
-        },
-        "weaponType": {
-          "value": "melee"
-        },
-        "attack": {
-          "value": ""
+          "otherTags": [],
+          "config": {}
         },
         "damageRolls": {
           "eq53uvgen4nhbmyar6fq": {
             "damage": "2d10+9",
-            "damageType": "slashing"
+            "damageType": "slashing",
+            "category": null
           }
         },
         "bonus": {
@@ -1981,7 +1965,21 @@
         },
         "attackEffects": {
           "value": []
-        }
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "_migration": {
+          "version": null,
+          "previous": null
+        },
+        "action": "strike",
+        "area": null,
+        "range": null,
+        "subjectToMAP": true
       },
       "ownership": {
         "default": 0
@@ -2012,41 +2010,22 @@
           "gm": "",
           "value": ""
         },
-        "source": {
-          "value": ""
-        },
         "rules": [],
         "slug": null,
-        "schema": {
-          "version": 0.827,
-          "lastMigration": {
-            "datetime": "2023-02-25T13:08:57.247-06:00",
-            "version": {
-              "schema": 0.815,
-              "foundry": "10.291",
-              "system": "4.8.1"
-            }
-          }
-        },
         "traits": {
           "value": [
             "agile",
-            "evil",
             "magical",
             "reach-10"
           ],
-          "rarity": "common"
-        },
-        "weaponType": {
-          "value": "melee"
-        },
-        "attack": {
-          "value": ""
+          "otherTags": [],
+          "config": {}
         },
         "damageRolls": {
           "fcflu2nmkjf8vvbr5x4f": {
             "damage": "2d8+9",
-            "damageType": "bludgeoning"
+            "damageType": "bludgeoning",
+            "category": null
           }
         },
         "bonus": {
@@ -2054,7 +2033,21 @@
         },
         "attackEffects": {
           "value": []
-        }
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "_migration": {
+          "version": null,
+          "previous": null
+        },
+        "action": "strike",
+        "area": null,
+        "range": null,
+        "subjectToMAP": true
       },
       "ownership": {
         "default": 0
@@ -2085,40 +2078,21 @@
           "gm": "",
           "value": ""
         },
-        "source": {
-          "value": ""
-        },
         "rules": [],
         "slug": null,
-        "schema": {
-          "version": 0.827,
-          "lastMigration": {
-            "datetime": "2023-02-25T13:08:57.247-06:00",
-            "version": {
-              "schema": 0.815,
-              "foundry": "10.291",
-              "system": "4.8.1"
-            }
-          }
-        },
         "traits": {
           "value": [
             "deadly-d10",
-            "range-increment-100",
             "reload-0"
           ],
-          "rarity": "common"
-        },
-        "weaponType": {
-          "value": "ranged"
-        },
-        "attack": {
-          "value": ""
+          "otherTags": [],
+          "config": {}
         },
         "damageRolls": {
           "5ammjgiw78a75oqwf6v5": {
             "damage": "2d6+9",
-            "damageType": "piercing"
+            "damageType": "piercing",
+            "category": null
           }
         },
         "bonus": {
@@ -2126,7 +2100,24 @@
         },
         "attackEffects": {
           "value": []
-        }
+        },
+        "range": {
+          "increment": 100,
+          "max": null
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "_migration": {
+          "version": null,
+          "previous": null
+        },
+        "action": "strike",
+        "area": null,
+        "subjectToMAP": true
       },
       "ownership": {
         "default": 0
@@ -2159,45 +2150,30 @@
           "gm": "",
           "value": "<p>@Localize[PF2E.NPC.Abilities.Glossary.Darkvision]</p>"
         },
-        "source": {
-          "value": ""
-        },
         "rules": [],
         "slug": "darkvision",
-        "schema": {
-          "version": 0.827,
-          "lastMigration": {
-            "datetime": "2023-02-25T13:08:57.247-06:00",
-            "version": {
-              "schema": 0.815,
-              "foundry": "10.291",
-              "system": "4.8.1"
-            }
-          }
-        },
         "traits": {
           "value": [],
-          "rarity": "common"
+          "otherTags": []
         },
         "actionType": {
           "value": "passive"
         },
-        "actionCategory": {
-          "value": "interaction"
-        },
         "actions": {
           "value": null
         },
-        "requirements": {
-          "value": ""
-        },
-        "trigger": {
-          "value": ""
-        },
         "deathNote": false,
-        "weapon": {
-          "value": ""
-        }
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "_migration": {
+          "version": null,
+          "previous": null
+        },
+        "category": null
       },
       "ownership": {
         "default": 0
@@ -2230,45 +2206,30 @@
           "gm": "",
           "value": "<p>@Localize[PF2E.NPC.Abilities.Glossary.AtWillSpells]</p>"
         },
-        "source": {
-          "value": ""
-        },
         "rules": [],
         "slug": "at-will-spells",
-        "schema": {
-          "version": 0.827,
-          "lastMigration": {
-            "datetime": "2023-02-25T13:08:57.247-06:00",
-            "version": {
-              "schema": 0.815,
-              "foundry": "10.291",
-              "system": "4.8.1"
-            }
-          }
-        },
         "traits": {
           "value": [],
-          "rarity": "common"
+          "otherTags": []
         },
         "actionType": {
           "value": "passive"
         },
-        "actionCategory": {
-          "value": "interaction"
-        },
         "actions": {
           "value": null
         },
-        "requirements": {
-          "value": ""
-        },
-        "trigger": {
-          "value": ""
-        },
         "deathNote": false,
-        "weapon": {
-          "value": ""
-        }
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "_migration": {
+          "version": null,
+          "previous": null
+        },
+        "category": null
       },
       "ownership": {
         "default": 0
@@ -2299,9 +2260,6 @@
           "gm": "",
           "value": ""
         },
-        "source": {
-          "value": ""
-        },
         "rules": [
           {
             "key": "FlatModifier",
@@ -2321,40 +2279,28 @@
           }
         ],
         "slug": null,
-        "schema": {
-          "version": 0.827,
-          "lastMigration": {
-            "datetime": "2023-02-25T13:08:57.247-06:00",
-            "version": {
-              "schema": 0.815,
-              "foundry": "10.291",
-              "system": "4.8.1"
-            }
-          }
-        },
         "traits": {
           "value": [],
-          "rarity": "common"
+          "otherTags": []
         },
         "actionType": {
           "value": "passive"
         },
-        "actionCategory": {
-          "value": "defensive"
-        },
         "actions": {
           "value": null
         },
-        "requirements": {
-          "value": ""
-        },
-        "trigger": {
-          "value": ""
-        },
         "deathNote": false,
-        "weapon": {
-          "value": ""
-        }
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "_migration": {
+          "version": null,
+          "previous": null
+        },
+        "category": null
       },
       "ownership": {
         "default": 0
@@ -2387,45 +2333,30 @@
           "gm": "",
           "value": "<p>@Localize[PF2E.NPC.Abilities.Glossary.Regeneration]</p>"
         },
-        "source": {
-          "value": ""
-        },
         "rules": [],
         "slug": "regeneration",
-        "schema": {
-          "version": 0.827,
-          "lastMigration": {
-            "datetime": "2023-02-25T13:08:57.247-06:00",
-            "version": {
-              "schema": 0.815,
-              "foundry": "10.291",
-              "system": "4.8.1"
-            }
-          }
-        },
         "traits": {
           "value": [],
-          "rarity": "common"
+          "otherTags": []
         },
         "actionType": {
           "value": "passive"
         },
-        "actionCategory": {
-          "value": "defensive"
-        },
         "actions": {
           "value": null
         },
-        "requirements": {
-          "value": ""
-        },
-        "trigger": {
-          "value": ""
-        },
         "deathNote": false,
-        "weapon": {
-          "value": ""
-        }
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "_migration": {
+          "version": null,
+          "previous": null
+        },
+        "category": null
       },
       "ownership": {
         "default": 0
@@ -2458,45 +2389,30 @@
           "gm": "",
           "value": "<p>@Localize[PF2E.NPC.Abilities.Glossary.AttackOfOpportunity]</p>"
         },
-        "source": {
-          "value": ""
-        },
         "rules": [],
         "slug": "attack-of-opportunity",
-        "schema": {
-          "version": 0.827,
-          "lastMigration": {
-            "datetime": "2023-02-25T13:08:57.247-06:00",
-            "version": {
-              "schema": 0.815,
-              "foundry": "10.291",
-              "system": "4.8.1"
-            }
-          }
-        },
         "traits": {
           "value": [],
-          "rarity": "common"
+          "otherTags": []
         },
         "actionType": {
           "value": "reaction"
         },
-        "actionCategory": {
-          "value": "defensive"
-        },
         "actions": {
           "value": null
         },
-        "requirements": {
-          "value": ""
-        },
-        "trigger": {
-          "value": ""
-        },
         "deathNote": false,
-        "weapon": {
-          "value": ""
-        }
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "_migration": {
+          "version": null,
+          "previous": null
+        },
+        "category": null
       },
       "ownership": {
         "default": 0
@@ -2529,50 +2445,34 @@
           "gm": "",
           "value": "<p>The onidoshi takes on the appearance of an ogre. This doesn't change their Speed or Strike attack and damage.</p>\n<hr />\n<p>@Localize[PF2E.NPC.Abilities.Glossary.ChangeShape]</p>"
         },
-        "source": {
-          "value": ""
-        },
         "rules": [],
         "slug": "change-shape",
-        "schema": {
-          "version": 0.827,
-          "lastMigration": {
-            "datetime": "2023-02-25T13:08:57.247-06:00",
-            "version": {
-              "schema": 0.815,
-              "foundry": "10.291",
-              "system": "4.8.1"
-            }
-          }
-        },
         "traits": {
           "value": [
             "concentrate",
             "polymorph",
-            "primal",
-            "transmutation"
+            "primal"
           ],
-          "rarity": "common"
+          "otherTags": []
         },
         "actionType": {
           "value": "action"
         },
-        "actionCategory": {
-          "value": "offensive"
-        },
         "actions": {
           "value": 1
         },
-        "requirements": {
-          "value": ""
-        },
-        "trigger": {
-          "value": ""
-        },
         "deathNote": false,
-        "weapon": {
-          "value": ""
-        }
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "_migration": {
+          "version": null,
+          "previous": null
+        },
+        "category": null
       },
       "ownership": {
         "default": 0

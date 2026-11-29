@@ -1,11 +1,22 @@
 {
   "id": "pf2e-conversion-rotrl",
   "title": "PF2e Conversion - Rise of the Runelords",
-  "description": "<p>A module containing Scenes and PF2e conversions of creatures from Rise of the Runelords.</p>",
-  "version": "#{VERSION}#",
+  "description": "<p>A module containing PF2e conversions of creatures from Rise of the Runelords.</p>",
+  "version": "0.0.0",
   "compatibility": {
     "minimum": "13",
     "verified": "13.351"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "pf2e",
+        "type": "system",
+        "compatibility": {
+          "minimum": "7.12.2"
+        }
+      }
+    ]
   },
   "packs": [
     {
@@ -97,72 +108,6 @@
       }
     },
     {
-      "name": "rotrl-scenes-chapter-1",
-      "label": "RotRL Scenes - Chapter 1",
-      "path": "packs/rotrl-scenes-chapter-1",
-      "type": "Scene",
-      "system": "pf2e",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rotrl-scenes-chapter-2",
-      "label": "RotRL Scenes - Chapter 2",
-      "path": "packs/rotrl-scenes-chapter-2",
-      "type": "Scene",
-      "system": "pf2e",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rotrl-scenes-chapter-3",
-      "label": "RotRL Scenes - Chapter 3",
-      "path": "packs/rotrl-scenes-chapter-3",
-      "type": "Scene",
-      "system": "pf2e",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rotrl-scenes-chapter-4",
-      "label": "RotRL Scenes - Chapter 4",
-      "path": "packs/rotrl-scenes-chapter-4",
-      "type": "Scene",
-      "system": "pf2e",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rotrl-scenes-chapter-5",
-      "label": "RotRL Scenes - Chapter 5",
-      "path": "packs/rotrl-scenes-chapter-5",
-      "type": "Scene",
-      "system": "pf2e",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
-      "name": "rotrl-scenes-chapter-6",
-      "label": "RotRL Scenes - Chapter 6",
-      "path": "packs/rotrl-scenes-chapter-6",
-      "type": "Scene",
-      "system": "pf2e",
-      "ownership": {
-        "PLAYER": "OBSERVER",
-        "ASSISTANT": "OWNER"
-      }
-    },
-    {
       "name": "rotrl-journal-entries",
       "label": "RotRL Journal Entries",
       "path": "packs/rotrl-journal-entries",
@@ -210,23 +155,23 @@
   "authors": [
     {
       "name": "JamzTheMan",
-      "url": "https://github.com/JamzTheMan/pf2e-conversion-rotrl",
-      "discord": "Jamz#7942",
+      "url": "https://github.com/JamzTheMan",
+      "discord": "jamztheman",
       "flags": {}
     },
     {
       "name": "Hawk",
-      "url": "https://github.com/digitalshadowhawk/pf2e-conversion-rotrl",
+      "url": "https://github.com/digitalshadowhawk",
       "discord": "digitalshadowhawk",
       "flags": {}
     }
   ],
   "esmodules": [
-    "/scripts/module.js"
+    "scripts/module.js"
   ],
-  "url": "#{URL}#",
-  "manifest": "https://github.com/JamzTheMan/pf2e-conversion-rotrl/releases/latest/download/module.json",
-  "download": "https://github.com/JamzTheMan/pf2e-conversion-rotrl/releases/download/1.0.0/module.zip",
+  "url": "https://github.com/digitalshadowhawk/pf2e-conversion-rotrl",
+  "manifest": "https://github.com/digitalshadowhawk/pf2e-conversion-rotrl/releases/latest/download/module.json",
+  "download": "https://github.com/digitalshadowhawk/pf2e-conversion-rotrl/releases/latest/download/module.zip",
   "media": [
     {
       "type": "icon",
@@ -235,5 +180,7 @@
       "flags": {}
     }
   ],
-  "flags": {}
+  "flags": {},
+  "license": "LICENSE",
+  "readme": "README.md"
 }

@@ -20,45 +20,30 @@
           "gm": "",
           "value": "<p>@Localize[PF2E.NPC.Abilities.Glossary.Darkvision]</p>"
         },
-        "source": {
-          "value": ""
-        },
         "rules": [],
         "slug": "darkvision",
-        "schema": {
-          "version": 0.827,
-          "lastMigration": {
-            "datetime": "2023-02-25T13:08:55.371-06:00",
-            "version": {
-              "schema": 0.815,
-              "foundry": "10.291",
-              "system": "4.8.1"
-            }
-          }
-        },
         "traits": {
           "value": [],
-          "rarity": "common"
+          "otherTags": []
         },
         "actionType": {
           "value": "passive"
         },
-        "actionCategory": {
-          "value": "interaction"
-        },
         "actions": {
           "value": null
         },
-        "requirements": {
-          "value": ""
-        },
-        "trigger": {
-          "value": ""
-        },
         "deathNote": false,
-        "weapon": {
-          "value": ""
-        }
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "_migration": {
+          "version": null,
+          "previous": null
+        },
+        "category": null
       },
       "ownership": {
         "default": 0,
@@ -566,42 +551,30 @@
           "gm": "",
           "value": "<p>Pinnacle of Leng don't need to breathe.&nbsp;&nbsp;</p>"
         },
-        "source": {
-          "value": ""
-        },
         "rules": [],
         "slug": null,
-        "schema": {
-          "version": 0.827,
-          "lastMigration": {
-            "datetime": "2023-02-25T13:08:55.371-06:00",
-            "version": {
-              "schema": 0.815,
-              "foundry": "10.291",
-              "system": "4.8.1"
-            }
-          }
-        },
         "traits": {
           "value": [],
-          "rarity": "common"
+          "otherTags": []
         },
         "actionType": {
           "value": "passive"
         },
-        "actionCategory": {
-          "value": ""
-        },
         "actions": {
           "value": null
         },
-        "requirements": {
-          "value": ""
+        "deathNote": false,
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
         },
-        "trigger": {
-          "value": ""
+        "_migration": {
+          "version": null,
+          "previous": null
         },
-        "deathNote": false
+        "category": null
       },
       "ownership": {
         "default": 0,
@@ -633,45 +606,32 @@
           "gm": "",
           "value": "<p>Many denizens of Leng carry strange rubies mined from quarries in Leng. As long as a creature holds a Leng ruby that it willingly accepted as a gift or payment from a denizen of Leng, any denizen of Leng can target that creature with outcast's curse, phantom pain, or mind reading at a range of 1 mile, and the bearer uses an outcome one degree of success worse than the result of its saving throw against outcast's curse.</p>"
         },
-        "source": {
-          "value": ""
-        },
         "rules": [],
         "slug": null,
-        "schema": {
-          "version": 0.827,
-          "lastMigration": {
-            "datetime": "2023-02-25T13:08:55.371-06:00",
-            "version": {
-              "schema": 0.815,
-              "foundry": "10.291",
-              "system": "4.8.1"
-            }
-          }
-        },
         "traits": {
           "value": [
-            "enchantment",
             "occult"
           ],
-          "rarity": "common"
+          "otherTags": []
         },
         "actionType": {
           "value": "passive"
         },
-        "actionCategory": {
-          "value": ""
-        },
         "actions": {
           "value": null
         },
-        "requirements": {
-          "value": ""
+        "deathNote": false,
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
         },
-        "trigger": {
-          "value": ""
+        "_migration": {
+          "version": null,
+          "previous": null
         },
-        "deathNote": false
+        "category": null
       },
       "ownership": {
         "default": 0,
@@ -709,7 +669,7 @@
         "slug": "ruby-small",
         "_migration": {
           "version": null,
-          "lastMigration": null
+          "previous": null
         },
         "traits": {
           "otherTags": [],
@@ -732,18 +692,17 @@
         },
         "hp": {
           "value": 0,
-          "max": 0,
-          "brokenThreshold": 0
+          "max": 0
         },
         "hardness": 0,
         "price": {
           "value": {
             "gp": 100
-          }
+          },
+          "per": 1
         },
         "equipped": {
-          "carryType": "worn",
-          "handsHeld": 0
+          "carryType": "worn"
         },
         "containerId": null,
         "size": "med",
@@ -761,42 +720,10 @@
                 "value": ""
               }
             }
-          },
-          "misidentified": {}
-        },
-        "stackGroup": "gems",
-        "source": {
-          "value": "Pathfinder Gamemastery Guide"
-        },
-        "schema": {
-          "version": 0.827,
-          "lastMigration": {
-            "datetime": "2023-02-25T13:08:55.371-06:00",
-            "version": {
-              "schema": 0.815,
-              "foundry": "10.291",
-              "system": "4.8.1"
-            }
           }
         },
-        "weight": {
-          "value": "-"
-        },
-        "equippedBulk": {
-          "value": ""
-        },
-        "negateBulk": {
-          "value": "0"
-        },
-        "preciousMaterial": {
-          "value": ""
-        },
-        "preciousMaterialGrade": {
-          "value": ""
-        },
-        "usage": {
-          "value": ""
-        }
+        "category": "gem",
+        "temporary": false
       },
       "ownership": {
         "default": 0,
@@ -914,6 +841,7 @@
         },
         "range": null,
         "expend": null,
+        "ammo": null,
         "reload": {
           "value": ""
         },
@@ -1026,42 +954,30 @@
           "gm": "",
           "value": "<p>@Compendium[pf2e-persistent-damage.pf2e-persistent-damage-effects.FppXwSShriCShhCE]{Effect: Fast Healing 5}</p>\n<hr />\n<p>A Pinnacle of Leng maintains a connection to Leng at all times, and when away from Leng, they have fast healing 5. They lose this ability on Leng or in areas where planar connections do not function. If killed, their body dissolves into nothingness in 1d4 rounds, leaving behind their equipment. A slain denizen reforms in Leng; they can be permanently killed only when their planar fast healing doesn't function.</p>"
         },
-        "source": {
-          "value": ""
-        },
         "rules": [],
         "slug": null,
-        "schema": {
-          "version": 0.827,
-          "lastMigration": {
-            "datetime": "2023-02-25T13:08:55.371-06:00",
-            "version": {
-              "schema": 0.815,
-              "foundry": "10.291",
-              "system": "4.8.1"
-            }
-          }
-        },
         "traits": {
           "value": [],
-          "rarity": "common"
+          "otherTags": []
         },
         "actionType": {
           "value": "passive"
         },
-        "actionCategory": {
-          "value": ""
-        },
         "actions": {
           "value": null
         },
-        "requirements": {
-          "value": ""
+        "deathNote": false,
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
         },
-        "trigger": {
-          "value": ""
+        "_migration": {
+          "version": null,
+          "previous": null
         },
-        "deathNote": false
+        "category": null
       },
       "ownership": {
         "default": 0,
@@ -1093,45 +1009,33 @@
           "gm": "",
           "value": "<p>A creature that takes damage from a denizens bite must succeed at a @Check[type:fortitude|dc:34] save or become @Compendium[pf2e.conditionitems.i3OJZU2nk64Df3xm]{Clumsy 1}. Each time a target fails an additional save against this ability, the condition value increases by 1 (to a maximum of clumsy 4). This condition value decreases by 1 every 24 hours.&nbsp;</p>\n<p>&nbsp;</p>"
         },
-        "source": {
-          "value": ""
-        },
         "rules": [],
         "slug": null,
-        "schema": {
-          "version": 0.827,
-          "lastMigration": {
-            "datetime": "2023-02-25T13:08:55.371-06:00",
-            "version": {
-              "schema": 0.815,
-              "foundry": "10.291",
-              "system": "4.8.1"
-            }
-          }
-        },
         "traits": {
           "value": [
             "curse",
             "occult"
           ],
-          "rarity": "common"
+          "otherTags": []
         },
         "actionType": {
           "value": "passive"
         },
-        "actionCategory": {
-          "value": ""
-        },
         "actions": {
           "value": null
         },
-        "requirements": {
-          "value": ""
+        "deathNote": false,
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
         },
-        "trigger": {
-          "value": ""
+        "_migration": {
+          "version": null,
+          "previous": null
         },
-        "deathNote": false
+        "category": null
       },
       "ownership": {
         "default": 0,
@@ -1163,22 +1067,8 @@
           "gm": "",
           "value": ""
         },
-        "source": {
-          "value": ""
-        },
         "rules": [],
         "slug": null,
-        "schema": {
-          "version": 0.827,
-          "lastMigration": {
-            "datetime": "2023-02-25T13:08:55.371-06:00",
-            "version": {
-              "schema": 0.815,
-              "foundry": "10.291",
-              "system": "4.8.1"
-            }
-          }
-        },
         "traits": {
           "value": [
             "agile",
@@ -1186,18 +1076,14 @@
             "magical",
             "trip"
           ],
-          "rarity": "common"
-        },
-        "weaponType": {
-          "value": "melee"
-        },
-        "attack": {
-          "value": ""
+          "otherTags": [],
+          "config": {}
         },
         "damageRolls": {
           "t57a4pxesy98uezamy5d": {
             "damage": "3d6+6",
-            "damageType": "slashing"
+            "damageType": "slashing",
+            "category": null
           }
         },
         "bonus": {
@@ -1206,9 +1092,22 @@
         "attackEffects": {
           "value": [
             "bleeding-wound"
-          ],
-          "custom": ""
-        }
+          ]
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "_migration": {
+          "version": null,
+          "previous": null
+        },
+        "action": "strike",
+        "area": null,
+        "range": null,
+        "subjectToMAP": true
       },
       "ownership": {
         "default": 0,
@@ -1240,39 +1139,21 @@
           "gm": "",
           "value": ""
         },
-        "source": {
-          "value": ""
-        },
         "rules": [],
         "slug": null,
-        "schema": {
-          "version": 0.827,
-          "lastMigration": {
-            "datetime": "2023-02-25T13:08:55.371-06:00",
-            "version": {
-              "schema": 0.815,
-              "foundry": "10.291",
-              "system": "4.8.1"
-            }
-          }
-        },
         "traits": {
           "value": [
             "agile",
             "finesse"
           ],
-          "rarity": "common"
-        },
-        "weaponType": {
-          "value": "melee"
-        },
-        "attack": {
-          "value": ""
+          "otherTags": [],
+          "config": {}
         },
         "damageRolls": {
           "epkp2ehz418urf68g487": {
             "damage": "3d10+6",
-            "damageType": "piercing"
+            "damageType": "piercing",
+            "category": null
           }
         },
         "bonus": {
@@ -1281,9 +1162,22 @@
         "attackEffects": {
           "value": [
             "debilitating-bite"
-          ],
-          "custom": ""
-        }
+          ]
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "_migration": {
+          "version": null,
+          "previous": null
+        },
+        "action": "strike",
+        "area": null,
+        "range": null,
+        "subjectToMAP": true
       },
       "ownership": {
         "default": 0,
@@ -1315,42 +1209,30 @@
           "gm": "",
           "value": "<p>Kukri inflicts bleeding wound.</p>\n<p>[[/r 1d6[persistent,bleed]]] damage</p>"
         },
-        "source": {
-          "value": ""
-        },
         "rules": [],
         "slug": null,
-        "schema": {
-          "version": 0.827,
-          "lastMigration": {
-            "datetime": "2023-02-25T13:08:55.371-06:00",
-            "version": {
-              "schema": 0.815,
-              "foundry": "10.291",
-              "system": "4.8.1"
-            }
-          }
-        },
         "traits": {
           "value": [],
-          "rarity": "common"
+          "otherTags": []
         },
         "actionType": {
           "value": "passive"
         },
-        "actionCategory": {
-          "value": ""
-        },
         "actions": {
           "value": null
         },
-        "requirements": {
-          "value": ""
+        "deathNote": false,
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
         },
-        "trigger": {
-          "value": ""
+        "_migration": {
+          "version": null,
+          "previous": null
         },
-        "deathNote": false
+        "category": null
       },
       "ownership": {
         "default": 0,
@@ -2335,42 +2217,30 @@
           "gm": "",
           "value": "<p><span style=\"color: #191813; font-family: Roboto, sans-serif; font-size: 13px;\">The target can understand all words regardless of language and also speak the languages of other creatures. When in a mixed group of creatures, each time the target speaks, it can choose a creature and speak in a language that creature understands, even if the target doesn't know what language that is.</span></p>"
         },
-        "source": {
-          "value": ""
-        },
         "rules": [],
         "slug": null,
-        "schema": {
-          "version": 0.827,
-          "lastMigration": {
-            "datetime": "2023-02-25T13:08:55.371-06:00",
-            "version": {
-              "schema": 0.815,
-              "foundry": "10.291",
-              "system": "4.8.1"
-            }
-          }
-        },
         "traits": {
           "value": [],
-          "rarity": "common"
+          "otherTags": []
         },
         "actionType": {
           "value": "passive"
         },
-        "actionCategory": {
-          "value": ""
-        },
         "actions": {
           "value": null
         },
-        "requirements": {
-          "value": ""
+        "deathNote": false,
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
         },
-        "trigger": {
-          "value": ""
+        "_migration": {
+          "version": null,
+          "previous": null
         },
-        "deathNote": false
+        "category": null
       },
       "ownership": {
         "default": 0,

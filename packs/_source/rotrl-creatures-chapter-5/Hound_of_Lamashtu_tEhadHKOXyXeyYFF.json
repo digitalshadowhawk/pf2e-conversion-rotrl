@@ -5,76 +5,6 @@
   "img": "modules/pf2e-conversion-rotrl/images/sihedron-rune.webp",
   "items": [
     {
-      "_id": "YKU9jNCU7sdhl9sE",
-      "name": "Attack of Opportunity",
-      "type": "action",
-      "img": "systems/pf2e/icons/actions/Reaction.webp",
-      "effects": [],
-      "folder": null,
-      "sort": 0,
-      "flags": {
-        "core": {}
-      },
-      "system": {
-        "description": {
-          "value": "<p><strong>Trigger</strong> A creature within your reach uses a manipulate action or a move action, makes a ranged attack, or leaves a square during a move action it's using.</p>\n<hr />\n<p>You lash out at a foe that leaves an opening. Make a melee Strike against the triggering creature. If your attack is a critical hit and the trigger was a manipulate action, you disrupt that action. This Strike doesn't count toward your multiple attack penalty, and your multiple attack penalty doesn't apply to this Strike.</p>"
-        },
-        "source": {
-          "value": "Pathfinder Core Rulebook"
-        },
-        "traits": {
-          "value": [],
-          "rarity": "common",
-          "custom": ""
-        },
-        "rules": [],
-        "slug": "attack-of-opportunity",
-        "schema": {
-          "version": 0.813,
-          "lastMigration": {
-            "datetime": "2023-01-11T11:05:15.381-06:00",
-            "version": {
-              "schema": 0.73,
-              "foundry": "10.291",
-              "system": "4.6.5"
-            }
-          }
-        },
-        "actionType": {
-          "value": "reaction"
-        },
-        "actionCategory": {
-          "value": ""
-        },
-        "actions": {
-          "value": null
-        },
-        "requirements": {
-          "value": ""
-        },
-        "trigger": {
-          "value": ""
-        },
-        "deathNote": false
-      },
-      "ownership": {
-        "default": 0,
-        "0kbENmzMft491rsv": 3
-      },
-      "_stats": {
-        "systemId": null,
-        "systemVersion": null,
-        "coreVersion": "13.350",
-        "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "compendiumSource": "Compendium.pf2e.actionspf2e.KAVf7AmRnbCAHrkT",
-        "duplicateSource": null,
-        "exportSource": null
-      },
-      "_key": "!actors.items!tEhadHKOXyXeyYFF.YKU9jNCU7sdhl9sE"
-    },
-    {
       "_id": "S409BTO76hJlJJuv",
       "name": "Bay",
       "type": "action",
@@ -87,24 +17,18 @@
       },
       "system": {
         "description": {
-          "value": "<p>All non-fiend creatures within 300 feet must attempt a @Check[type:will|dc:28] save or become @Compendium[pf2e.conditionitems.TBSHQspnbcqxsmjL]{Frightened 1}.</p>\n<p>A creature that critically fails and is within 60 feet of the Hound is instead @Compendium[pf2e.conditionitems.TBSHQspnbcqxsmjL]{Frightened 3} and @Compendium[pf2e.conditionitems.sDPxOjQ9kx2RZE8D]{Fleeing} for [[/r 1d4]] rounds or until it recovers from its frightened condition. Whether a creature succeeds or fails, the creature is temporarily immune to Bay for 24 hours.&nbsp;</p>"
-        },
-        "source": {
-          "value": ""
+          "value": "<p>All non-fiend creatures within 300 feet must attempt a @Check[type:will|dc:28] save or become @Compendium[pf2e.conditionitems.TBSHQspnbcqxsmjL]{Frightened 1}.</p><p>A creature that critically fails and is within 60 feet of the Hound is instead @Compendium[pf2e.conditionitems.TBSHQspnbcqxsmjL]{Frightened 3} and @Compendium[pf2e.conditionitems.sDPxOjQ9kx2RZE8D]{Fleeing} for [[/r 1d4]] rounds or until it recovers from its frightened condition. Whether a creature succeeds or fails, the creature is temporarily immune to Bay for 24 hours. </p>",
+          "gm": ""
         },
         "traits": {
           "value": [
             "auditory",
             "concentrate",
             "divine",
-            "enchantment",
             "fear",
             "mental"
           ],
-          "rarity": {
-            "value": "common"
-          },
-          "custom": ""
+          "otherTags": []
         },
         "rules": [
           {
@@ -115,33 +39,28 @@
           }
         ],
         "slug": null,
-        "schema": {
-          "version": 0.813,
-          "lastMigration": {
-            "datetime": "2023-01-11T11:05:15.381-06:00",
-            "version": {
-              "schema": 0.73,
-              "foundry": "10.291",
-              "system": "4.6.5"
-            }
-          }
-        },
         "actionType": {
           "value": "action"
-        },
-        "actionCategory": {
-          "value": "offensive"
         },
         "actions": {
           "value": 3
         },
-        "requirements": {
-          "value": ""
+        "deathNote": false,
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
         },
-        "trigger": {
-          "value": ""
+        "_migration": {
+          "version": 0.955,
+          "previous": {
+            "schema": null,
+            "foundry": "13.351",
+            "system": "7.12.2"
+          }
         },
-        "deathNote": false
+        "category": null
       },
       "ownership": {
         "default": 0,
@@ -149,13 +68,13 @@
         "0kbENmzMft491rsv": 3
       },
       "_stats": {
-        "systemId": null,
-        "systemVersion": null,
-        "coreVersion": "13.350",
+        "systemId": "pf2e",
+        "systemVersion": "7.12.2",
+        "coreVersion": "13.351",
         "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
-        "compendiumSource": "Compendium.pf2e-animal-companions.AC-Advanced-Maneuvers.EvuMVR9ut9wIHOtq",
+        "modifiedTime": 1787169158738,
+        "lastModifiedBy": "FmfifLIOr4CQQOc0",
+        "compendiumSource": "Compendium.pf2e-animal-companions.AC-Advanced-Maneuvers.Item.EvuMVR9ut9wIHOtq",
         "duplicateSource": null,
         "exportSource": null
       },
@@ -174,62 +93,51 @@
       },
       "system": {
         "description": {
-          "value": "<p><strong>Saving Throw</strong> @Check[type:fortitude|dc:28|name:Lamashtu Venom]</p>\n<p><strong>Max Duration</strong> 6 Rounds</p>\n<p><strong>Stage 1</strong> [[/r 2d6[poison]]] damage and @Compendium[pf2e.conditionitems.MIRkyAjyBeXivMa7]{Enfeebled 1}</p>\n<p><strong>Stage 2</strong>&nbsp;<span style=\"font-family: var(--font-primary); font-size: var(--font-size-14);\">[[/r 2d6[poison]]] damage and @Compendium[pf2e.conditionitems.MIRkyAjyBeXivMa7]{Enfeebled 1} and @Compendium[pf2e.conditionitems.xYTAsEpcJE1Ccni3]{Slowed 1}</span></p>\n<p><strong>Stage 3</strong>&nbsp;<span style=\"font-family: var(--font-primary); font-size: var(--font-size-14);\">[[/r 2d6[poison]]] damage and @Compendium[pf2e.conditionitems.MIRkyAjyBeXivMa7]{Enfeebled 2} and @Compendium[pf2e.conditionitems.xYTAsEpcJE1Ccni3]{Slowed 1}</span></p>\n<p><span style=\"font-family: var(--font-primary); font-size: var(--font-size-14);\">&nbsp;</span></p>"
-        },
-        "source": {
-          "value": ""
+          "value": "<p><strong>Saving Throw</strong> @Check[type:fortitude|dc:28]</p><p><strong>Max Duration</strong> 6 Rounds</p><p><strong>Stage 1</strong> @Damage[2d6[poison]] damage and @Compendium[pf2e.conditionitems.MIRkyAjyBeXivMa7]{Enfeebled 1}</p><p><strong>Stage 2</strong> @Damage[2d6[poison]]<span style=\"font-family:var(--font-primary);font-size:var(--font-size-14)\">] damage and @Compendium[pf2e.conditionitems.MIRkyAjyBeXivMa7]{Enfeebled 1} and @Compendium[pf2e.conditionitems.xYTAsEpcJE1Ccni3]{Slowed 1}</span></p><p><strong>Stage 3</strong> @Damage[2d6[poison]]<span style=\"font-family:var(--font-primary);font-size:var(--font-size-14)\"> damage and @Compendium[pf2e.conditionitems.MIRkyAjyBeXivMa7]{Enfeebled 2} and @Compendium[pf2e.conditionitems.xYTAsEpcJE1Ccni3]{Slowed 1}</span></p><p><span style=\"font-family:var(--font-primary);font-size:var(--font-size-14)\"> </span></p>",
+          "gm": ""
         },
         "traits": {
           "value": [
             "poison"
           ],
-          "rarity": "common",
-          "custom": ""
+          "otherTags": []
         },
         "rules": [],
         "slug": null,
-        "schema": {
-          "version": 0.813,
-          "lastMigration": {
-            "datetime": "2023-01-11T11:05:15.381-06:00",
-            "version": {
-              "schema": 0.73,
-              "foundry": "10.291",
-              "system": "4.6.5"
-            }
-          }
-        },
         "actionType": {
           "value": "passive"
-        },
-        "actionCategory": {
-          "value": "offensive"
         },
         "actions": {
           "value": null
         },
-        "requirements": {
-          "value": ""
-        },
-        "trigger": {
-          "value": ""
-        },
         "deathNote": false,
-        "weapon": {
-          "value": ""
-        }
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "_migration": {
+          "version": 0.955,
+          "previous": {
+            "schema": null,
+            "foundry": "13.351",
+            "system": "7.12.2"
+          }
+        },
+        "category": null
       },
       "ownership": {
         "default": 0,
         "0kbENmzMft491rsv": 3
       },
       "_stats": {
-        "systemId": null,
-        "systemVersion": null,
-        "coreVersion": "13.350",
+        "systemId": "pf2e",
+        "systemVersion": "7.12.2",
+        "coreVersion": "13.351",
         "createdTime": null,
-        "modifiedTime": null,
-        "lastModifiedBy": null,
+        "modifiedTime": 1787169296864,
+        "lastModifiedBy": "FmfifLIOr4CQQOc0",
         "compendiumSource": "Item.IiO8ytUL6tJgUAXR",
         "duplicateSource": null,
         "exportSource": null
@@ -247,41 +155,23 @@
       "flags": {},
       "system": {
         "description": {
-          "value": ""
-        },
-        "source": {
-          "value": ""
+          "value": "",
+          "gm": ""
         },
         "traits": {
           "value": [
-            "evil"
+            "unholy"
           ],
-          "rarity": "common",
-          "custom": ""
+          "otherTags": [],
+          "config": {}
         },
         "rules": [],
         "slug": null,
-        "schema": {
-          "version": 0.813,
-          "lastMigration": {
-            "datetime": "2023-01-11T11:05:15.381-06:00",
-            "version": {
-              "schema": 0.73,
-              "foundry": "10.291",
-              "system": "4.6.5"
-            }
-          }
-        },
-        "weaponType": {
-          "value": "melee"
-        },
-        "attack": {
-          "value": ""
-        },
         "damageRolls": {
           "urbre3z0j17x892of6k0": {
             "damage": "2d8+11",
-            "damageType": "evil"
+            "damageType": "bludgeoning",
+            "category": null
           }
         },
         "bonus": {
@@ -291,9 +181,26 @@
           "value": [
             "knockdown",
             "sinister-bite"
-          ],
-          "custom": ""
-        }
+          ]
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "_migration": {
+          "version": 0.955,
+          "previous": {
+            "schema": null,
+            "foundry": "13.351",
+            "system": "7.12.2"
+          }
+        },
+        "action": "strike",
+        "area": null,
+        "range": null,
+        "subjectToMAP": true
       },
       "ownership": {
         "default": 0,
@@ -323,41 +230,23 @@
       "flags": {},
       "system": {
         "description": {
-          "value": ""
-        },
-        "source": {
-          "value": ""
+          "value": "",
+          "gm": ""
         },
         "traits": {
           "value": [
-            "evil"
+            "unholy"
           ],
-          "rarity": "common",
-          "custom": ""
+          "otherTags": [],
+          "config": {}
         },
         "rules": [],
         "slug": null,
-        "schema": {
-          "version": 0.813,
-          "lastMigration": {
-            "datetime": "2023-01-11T11:05:15.381-06:00",
-            "version": {
-              "schema": 0.73,
-              "foundry": "10.291",
-              "system": "4.6.5"
-            }
-          }
-        },
-        "weaponType": {
-          "value": "melee"
-        },
-        "attack": {
-          "value": ""
-        },
         "damageRolls": {
           "385x2f4ovqf2fzrrwzor": {
             "damage": "2d6+9",
-            "damageType": "piercing"
+            "damageType": "piercing",
+            "category": null
           }
         },
         "bonus": {
@@ -366,9 +255,26 @@
         "attackEffects": {
           "value": [
             "lamashtu-venom"
-          ],
-          "custom": ""
-        }
+          ]
+        },
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "_migration": {
+          "version": 0.955,
+          "previous": {
+            "schema": null,
+            "foundry": "13.351",
+            "system": "7.12.2"
+          }
+        },
+        "action": "strike",
+        "area": null,
+        "range": null,
+        "subjectToMAP": true
       },
       "ownership": {
         "default": 0,
@@ -400,48 +306,37 @@
       },
       "system": {
         "description": {
-          "value": "<p>A good creature bitten by a yeth hound must attempt a @Check[type:will|dc:28] save. On a critical success, the creature is temporarily immune to sinister bite for 1 minute. A creature that fails becomes @Compendium[pf2e.conditionitems.TBSHQspnbcqxsmjL]{Frightened 1}, or increases the value of its frightened condition by 1 if already frightened.</p>"
-        },
-        "source": {
-          "value": ""
+          "value": "<p>A good creature bitten by a yeth hound must attempt a @Check[type:will|dc:28] save. On a critical success, the creature is temporarily immune to sinister bite for 1 minute. A creature that fails becomes @Compendium[pf2e.conditionitems.TBSHQspnbcqxsmjL]{Frightened 1}, or increases the value of its frightened condition by 1 if already frightened.</p>",
+          "gm": ""
         },
         "traits": {
           "value": [],
-          "rarity": "common",
-          "custom": ""
+          "otherTags": []
         },
         "rules": [],
         "slug": null,
-        "schema": {
-          "version": 0.813,
-          "lastMigration": {
-            "datetime": "2023-01-11T11:05:15.381-06:00",
-            "version": {
-              "schema": 0.73,
-              "foundry": "10.291",
-              "system": "4.6.5"
-            }
-          }
-        },
         "actionType": {
           "value": "passive"
-        },
-        "actionCategory": {
-          "value": "offensive"
         },
         "actions": {
           "value": null
         },
-        "requirements": {
-          "value": ""
-        },
-        "trigger": {
-          "value": ""
-        },
         "deathNote": false,
-        "weapon": {
-          "value": ""
-        }
+        "publication": {
+          "title": "",
+          "authors": "",
+          "license": "OGL",
+          "remaster": false
+        },
+        "_migration": {
+          "version": 0.955,
+          "previous": {
+            "schema": null,
+            "foundry": "13.351",
+            "system": "7.12.2"
+          }
+        },
+        "category": null
       },
       "ownership": {
         "default": 0,
@@ -459,11 +354,70 @@
         "exportSource": null
       },
       "_key": "!actors.items!tEhadHKOXyXeyYFF.ZvFyU8nEsgwX7qYq"
+    },
+    {
+      "img": "systems/pf2e/icons/actions/Reaction.webp",
+      "name": "Reactive Strike",
+      "system": {
+        "actionType": {
+          "value": "reaction"
+        },
+        "actions": {
+          "value": null
+        },
+        "category": "defensive",
+        "description": {
+          "value": "<p>@Localize[PF2E.NPC.Abilities.Glossary.ReactiveStrike]</p>",
+          "gm": ""
+        },
+        "publication": {
+          "license": "ORC",
+          "remaster": true,
+          "title": "Pathfinder Monster Core",
+          "authors": ""
+        },
+        "rules": [],
+        "traits": {
+          "value": [],
+          "otherTags": []
+        },
+        "slug": "reactive-strike",
+        "_migration": {
+          "version": 0.955,
+          "previous": {
+            "schema": 0.955,
+            "foundry": "13.351",
+            "system": "7.12.2"
+          }
+        }
+      },
+      "type": "action",
+      "_stats": {
+        "compendiumSource": "Compendium.pf2e.bestiary-ability-glossary-srd.Item.W7SbTykXrNwxDzJc",
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "pf2e",
+        "systemVersion": "7.12.2",
+        "createdTime": 1787169133903,
+        "modifiedTime": 1787169133903,
+        "lastModifiedBy": "FmfifLIOr4CQQOc0"
+      },
+      "effects": [],
+      "folder": null,
+      "sort": 0,
+      "ownership": {
+        "default": 0,
+        "FmfifLIOr4CQQOc0": 3
+      },
+      "flags": {},
+      "_id": "1Bt9zkizGvkJSoRU",
+      "_key": "!actors.items!tEhadHKOXyXeyYFF.1Bt9zkizGvkJSoRU"
     }
   ],
   "effects": [],
   "folder": null,
-  "sort": 0,
+  "sort": 4400000,
   "flags": {
     "pf2e": {
       "lootable": false
@@ -473,7 +427,7 @@
   "system": {
     "attributes": {
       "hp": {
-        "value": 10,
+        "value": 160,
         "temp": 0,
         "max": 160,
         "details": ""
@@ -490,12 +444,6 @@
         "otherSpeeds": [],
         "details": ""
       },
-      "initiative": {
-        "ability": "perception"
-      },
-      "perception": {
-        "value": 18
-      },
       "weaknesses": [
         {
           "type": "silver",
@@ -508,8 +456,10 @@
     },
     "details": {
       "languages": {
-        "value": [],
-        "details": ""
+        "value": [
+          "chthonian"
+        ],
+        "details": "(cannot speak)"
       },
       "level": {
         "value": 9
@@ -523,19 +473,16 @@
         "license": "OGL",
         "remaster": false
       },
-      "alignment": {
-        "value": "NE"
-      },
-      "source": {
-        "value": "",
-        "author": ""
-      },
       "creatureType": ""
     },
     "resources": {},
     "_migration": {
-      "version": null,
-      "previous": null
+      "version": 0.955,
+      "previous": {
+        "schema": 0.813,
+        "foundry": "13.351",
+        "system": "7.12.2"
+      }
     },
     "abilities": {
       "str": {
@@ -559,7 +506,7 @@
     },
     "perception": {
       "details": "",
-      "mod": 0,
+      "mod": 18,
       "senses": [],
       "vision": true
     },
@@ -581,32 +528,13 @@
     "traits": {
       "value": [
         "beast",
-        "fiend"
+        "evil",
+        "fiend",
+        "unholy"
       ],
       "rarity": "common",
       "size": {
         "value": "med"
-      },
-      "senses": {
-        "value": ""
-      },
-      "languages": {
-        "value": [
-          "abyssal"
-        ],
-        "selected": [],
-        "custom": "(cannot speak)"
-      }
-    },
-    "schema": {
-      "version": 0.813,
-      "lastMigration": {
-        "datetime": "2023-01-11T11:05:15.381-06:00",
-        "version": {
-          "schema": 0.73,
-          "foundry": "10.291",
-          "system": "4.6.5"
-        }
       }
     },
     "customModifiers": {}
@@ -716,11 +644,11 @@
   },
   "_stats": {
     "systemId": "pf2e",
-    "systemVersion": "4.6.5",
-    "coreVersion": "13.350",
+    "systemVersion": "7.12.2",
+    "coreVersion": "13.351",
     "createdTime": 1673456715992,
-    "modifiedTime": 1673457034122,
-    "lastModifiedBy": "ZFGymRexiCVeiXzz",
+    "modifiedTime": 1795982472755,
+    "lastModifiedBy": "bzpO7kwxkhidtvga",
     "compendiumSource": "Actor.h1sOMU06Eyt4Xvpy",
     "duplicateSource": null,
     "exportSource": null

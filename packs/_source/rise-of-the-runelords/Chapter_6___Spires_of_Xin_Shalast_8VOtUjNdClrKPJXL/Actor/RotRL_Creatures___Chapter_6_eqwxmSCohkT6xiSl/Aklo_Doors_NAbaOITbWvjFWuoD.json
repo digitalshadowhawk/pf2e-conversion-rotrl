@@ -19,22 +19,15 @@
     }
   },
   "system": {
-    "source": {
-      "value": "Pathfinder Core Rulebook"
-    },
-    "creatureType": "",
     "saves": {
       "fortitude": {
-        "value": 1,
-        "saveDetail": ""
+        "value": 1
       },
       "reflex": {
-        "value": 1,
-        "saveDetail": ""
+        "value": 1
       },
       "will": {
-        "value": 0,
-        "saveDetail": ""
+        "value": 0
       }
     },
     "attributes": {
@@ -45,8 +38,7 @@
         "value": 12,
         "max": 12,
         "temp": 0,
-        "details": "",
-        "tempmax": 0
+        "details": ""
       },
       "hardness": 3,
       "stealth": {
@@ -54,18 +46,22 @@
         "details": "<p>(master)</p>"
       },
       "emitsSound": "encounter",
-      "hasHealth": true,
       "immunities": [
         {
-          "type": "critical-hits"
+          "type": "critical-hits",
+          "exceptions": []
         },
         {
-          "type": "object-immunities"
+          "type": "object-immunities",
+          "exceptions": []
         },
         {
-          "type": "precision"
+          "type": "precision",
+          "exceptions": []
         }
-      ]
+      ],
+      "weaknesses": [],
+      "resistances": []
     },
     "details": {
       "isComplex": false,
@@ -75,9 +71,14 @@
       "disable": "<p><span style=\"font-family: var(--font-primary); font-size: var(--font-size-14);\">@Check[type:thievery|dc:40] (Master)</span></p>\n<p>Or @Compendium[pf2e.spells-srd.9HpwDN4MYQJnW0LG]{Dispel Magic} (8th level; counteract DC 35) to counteract the trap before it triggers or to counteract the effect after the trap is triggered&nbsp;</p>",
       "description": "<p>The labyrinthine script draws you into an extradimensional nightmare maze of eldritch origin and traps you there.</p>",
       "reset": "",
-      "routine": "<p><strong>Trigger</strong> - Touching the door or reading the runes attempts to trap intruders in an extradimensional nightmare maze.</p>\n<p><strong>Effect</strong> - All valid creatures within 30 feet are trapped in a @Compendium[pf2e.spells-srd.Oj1PJBMQD9vuwCv7]{Maze} spell (DC 36), but once any one trapped creature escapes the maze, all currently entrapped victims escape at once, reappearing on the north side of the now-once-again closed Aklo doors. Each round they are trapped each victim is subject to a 4th level @Compendium[pf2e.spells-srd.tlcrVRqW1MSKJ5IC]{Phantasmal Killer} spell (DC 36)&nbsp;</p>\n<p>&nbsp;</p>"
+      "routine": "<p><strong>Trigger</strong> - Touching the door or reading the runes attempts to trap intruders in an extradimensional nightmare maze.</p>\n<p><strong>Effect</strong> - All valid creatures within 30 feet are trapped in a @Compendium[pf2e.spells-srd.Oj1PJBMQD9vuwCv7]{Maze} spell (DC 36), but once any one trapped creature escapes the maze, all currently entrapped victims escape at once, reappearing on the north side of the now-once-again closed Aklo doors. Each round they are trapped each victim is subject to a 4th level @Compendium[pf2e.spells-srd.tlcrVRqW1MSKJ5IC]{Phantasmal Killer} spell (DC 36)&nbsp;</p>\n<p>&nbsp;</p>",
+      "publication": {
+        "title": "",
+        "authors": "",
+        "license": "OGL",
+        "remaster": false
+      }
     },
-    "statusEffects": [],
     "traits": {
       "value": [
         "magical",
@@ -88,18 +89,10 @@
         "value": "med"
       }
     },
-    "schema": {
-      "version": 0.827,
-      "lastMigration": {
-        "datetime": "2023-02-25T13:08:59.034-06:00",
-        "version": {
-          "schema": 0.815,
-          "foundry": "10.291",
-          "system": "4.8.1"
-        }
-      }
-    },
-    "customModifiers": {}
+    "_migration": {
+      "version": null,
+      "previous": null
+    }
   },
   "ownership": {
     "default": 0,

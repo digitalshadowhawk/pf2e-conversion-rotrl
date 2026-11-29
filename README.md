@@ -14,21 +14,16 @@ For more information or to contribute, join us in the [A Series of Dice-Based Ev
 
 ![](docs/install-module.webp)
 
-*Note: This module only contains Compendium Packs and can be turned off after importing any scenes or actors you want/need into your world, but you should leave it installed if you imported any scenes or used any artwork from the module folder.*
+*Note: This module only contains Compendium Packs and can be turned off after importing any actors you want/need into your world, but you should leave it installed if you used any artwork from the module folder.*
 
 * * *
 
+Many images have been removed in version 3.0.0. If you had scenes from a previous version, those links will be broken. If you need those scenes still, I recommend locking the module to version 2.5.5, however you'll likely get more use out of [Racooze's Rise of the Runelords Battlemaps](https://foundryvtt.com/packages/racoozes-rise-of-the-runelords-battlemaps)
 Currently, this module is updated to work with Foundry VTT v13.x/PF2e System v7.10+ and includes:
  * All Converted NPC's plus a couple of variants for all 6 chapters
  * A few loot actors for Chapter 3 & 4
- * Most Scenes (with walls and lights) for Chapters 3-4
- * A LOT of extra artwork and alternate maps. Everyone has different tastes and some community created content has been lost over the last decade but a few of us have tried to collect and preserve it. After installing the module, look in `modules/pf2e-conversion-rotrl/images` folder.
-
-Some scenes that I used for Chapters 3 & 4 had to be omitted because official images from Paizo were used to run those scenes, but you fill find most of the major scenes ready to run, just drop actors from the compendiums.
 
 What you will not find are journal entries for room text or chapter background info as that would not be OGL. You will also need to find art for all the NPC's for the same reason.
-
-I have spun up a data entry world to host this module and if you would like to fill in the gaps like missing scene or actors, hit me up on discord.
 
 * * *
 ### Importing the Module
@@ -54,7 +49,6 @@ If you are seeing missing artwork (white triable with ! mark) I had some maps us
 
 TODO:
  * Journal entries for Jorgenfist infiltration Subsystem & The Ancient Library Subsystem by Lawrencelot#3356
- * Macro or some method to include actors placed on scenes, maybe...
  
 * * *
 
@@ -65,7 +59,7 @@ Compendium packs are stored two ways:
 - `packs/_source/<pack-name>/**/*.json` - plaintext JSON, one file per document, organized into folders that mirror each compendium's actual Foundry folder structure.
 - `packs/<pack-name>/` - the compiled LevelDB pack that Foundry actually loads. These will not be saved, but are generated from the JSON files - don't edit directly.
 
-The `rise-of-the-runelords` pack is an Adventure-type compendium, so it's additionally "exploded" on extraction: every embedded Actor/Item/Scene/JournalEntry gets its own file instead of being buried inside one giant Adventure blob, which keeps diffs reviewable. Recompiling automatically reassembles the Adventure document from those files - no extra steps needed beyond the usual `npm run pack`.
+The `rise-of-the-runelords` pack is an Adventure-type compendium, so it's additionally "exploded" on extraction: every embedded Actor/Item/JournalEntry gets its own file instead of being buried inside one giant Adventure blob, which keeps diffs reviewable. Recompiling automatically reassembles the Adventure document from those files - no extra steps needed beyond the usual `npm run pack`.
 
 Conversion between the two is handled by [`@foundryvtt/foundryvtt-cli`](https://github.com/foundryvtt/foundryvtt-cli) via `scripts/packs.mjs`, which reads the pack list straight from `module.json`.
 
@@ -77,7 +71,7 @@ npm install
 
 **Pull changes made in Foundry back into JSON**
 
-If you edited an actor, item, scene, etc. from inside Foundry (which writes to the compiled LevelDB pack), extract those changes back to plaintext JSON so they can be committed:
+If you edited an actor, item, etc. from inside Foundry (which writes to the compiled LevelDB pack), extract those changes back to plaintext JSON so they can be committed:
 
 ```
 npm run unpack
